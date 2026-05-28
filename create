@@ -1,0 +1,4 @@
+#!/bin/bash
+read -p "enter your folder name :" folder_name
+mkdir -p folder_name
+echo "your folder $folder_name created "
